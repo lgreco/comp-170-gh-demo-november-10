@@ -1,2 +1,2 @@
-# comp-170-gh-demo-november-10
+# COMP 170 Github demo
 Demo for COMP 170 - how to setup a repo
